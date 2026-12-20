@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /saved/
+Sitemap: https://studiofirework.com/sitemap.xml
