@@ -1,6 +1,32 @@
 window.ResourceCatalogue = {
   "tools": [
     {
+      "id": "d-tools",
+      "name": "D Tools",
+      "url": "https://light-stroke-rail.vercel.app/",
+      "group": "Motion",
+      "description": "免费在线动效与品牌视觉工具箱，内置 Lightrails 动态光轨、Linerails 3D 几何网格海报、Logo Grid 辅助线动画，以及 ASCII 字符画、实验拉伸字和 SVG 3D 膨胀共 6 款工具。",
+      "descriptionEn": "A free web suite of 6 motion and brand design tools: Lightrails, Linerails 3D poster grids, Logo Grid construction animations, ASCII art, experimental typography, and 3D SVG inflate.",
+      "icon": null,
+      "poster": "/assets/catalogue/d-tools-preview.webp",
+      "tags": [
+        "D Tools",
+        "Lightrails",
+        "Linerails",
+        "Logo Grid",
+        "动态光轨",
+        "3D网格",
+        "Logo辅助线",
+        "动态海报",
+        "品牌提案",
+        "SVG",
+        "动效工具"
+      ],
+      "formats": "PNG (up to 6K) / Video / GIF / SVG",
+      "usageNote": "建议在电脑端普通浏览器打开，6 款工具全部免费即用。支持实时滑块调参、切换多套海报与提案模板，Logo Grid 支持上传自定义 SVG 自动生成辅助线动画。",
+      "usageNoteEn": "Best used in a desktop browser. All 6 tools are free with live slider controls, poster and deck templates, and custom SVG upload in Logo Grid."
+    },
+    {
       "id": "brik-space",
       "name": "Brik",
       "url": "https://brik.space/",
